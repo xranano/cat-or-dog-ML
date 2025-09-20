@@ -73,3 +73,4 @@ This project is for educational purposes only. Dataset belongs to Kaggle/Microso
 This way it looks **professional, replicable, and forward-looking**.  
 
 👉 Do you want me to also write the `requirements.txt` for you (with proper pinned versions), so you can just drop it in the repo?# cat-or-dog-prediction
+# cat-or-dog-prediction
